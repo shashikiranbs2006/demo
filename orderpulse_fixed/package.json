@@ -1,0 +1,6 @@
+{
+  "name": "orderpulse-helpers",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "Frontend pricing and promo helpers for OrderPulse (Fixed)"
+}

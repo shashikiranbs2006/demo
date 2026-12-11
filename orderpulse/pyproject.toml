@@ -1,0 +1,5 @@
+[project]
+name = "orderpulse"
+version = "0.1.0"
+description = "E-commerce order pricing, shipping, refunds, and fulfillment queue engine"
+requires-python = ">=3.10"
